@@ -10,12 +10,7 @@ interface SidebarLink {
   external?: boolean;
 }
 
-interface SidebarProps {
-  isOpen?: boolean;
-  toggleSidebar?: () => void;
-}
-
-const Sidebar: React.FC<SidebarProps> = ({ isOpen, toggleSidebar }) => {
+export default function Sidebar() {
   const sidebarRef = useRef<HTMLDivElement>(null);
   const linkTextsRef = useRef<NodeListOf<Element> | null>(null);
   const [isExpanded, setIsExpanded] = useState(false);
@@ -205,7 +200,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, toggleSidebar }) => {
                 transition: 'opacity 0.2s ease'
               }}
             >
-              Türkiye'nin güvenilir lojistik ağı
+              Türkiye&apos;nin güvenilir lojistik ağı
             </div>
           </div>
         </div>
@@ -214,4 +209,4 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, toggleSidebar }) => {
   );
 };
 
-export default Sidebar;
+

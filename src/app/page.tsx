@@ -153,7 +153,7 @@ export default function Home() {
                   <span className="fs-1">⚡</span>
                 </div>
                 <h4 className="fw-bold mb-3 text-success">Hızlı Teslimat</h4>
-                <p className="text-muted">24-48 saat içinde teslim garantisi. İstanbul'dan tüm Türkiye'ye düzenli sefer programımız ile ekspres ulaşım.</p>
+                <p className="text-muted">24-48 saat içinde teslim garantisi. İstanbul&apos;dan tüm Türkiye&apos;ye düzenli sefer programımız ile ekspres ulaşım.</p>
               </div>
             </div>
           </div>
@@ -231,8 +231,8 @@ export default function Home() {
                 <div className="col-md-6">
                   <h4 className="fw-bold text-primary mb-3">Parsiyel Taşımacılık</h4>
                   <p className="text-muted">
-                    Küçük ve orta boy yüklerinizi ekonomik fiyatlarla Türkiye'nin her yerine güvenle ulaştırıyoruz. 
-                    İstanbul'dan başlayarak tüm illere düzenli sefer programımızla hızlı teslimat garantisi veriyoruz.
+                    Küçük ve orta boy yüklerinizi ekonomik fiyatlarla Türkiye&apos;nin her yerine güvenle ulaştırıyoruz. 
+                    İstanbul&apos;dan başlayarak tüm illere düzenli sefer programımızla hızlı teslimat garantisi veriyoruz.
                   </p>
                 </div>
                 <div className="col-md-6">
@@ -252,8 +252,8 @@ export default function Home() {
                 <div className="col-md-6">
                   <h4 className="fw-bold text-primary mb-3">Kapsamlı Hizmet Ağı</h4>
                   <p className="text-muted">
-                    İstanbul merkezli olarak Bodrum, İzmir, Ankara, Bursa ve Türkiye'nin tüm illerine 
-                    düzenli kargo hizmeti sağlıyoruz.
+                                               İstanbul merkezli olarak Bodrum, İzmir, Ankara, Bursa ve Türkiye&apos;nin tüm illerine
+                           düzenli kargo hizmeti sağlıyoruz.
                   </p>
                 </div>
               </div>
@@ -270,7 +270,7 @@ export default function Home() {
               <p className="mb-0">&copy; 2024 İstambar Lojistik. Tüm hakları saklıdır.</p>
             </div>
             <div className="col-lg-6 text-lg-end">
-              <span className="text-muted">Türkiye'nin güvenilir lojistik ağı</span>
+                                     <span className="text-muted">Türkiye&apos;nin güvenilir lojistik ağı</span>
             </div>
           </div>
         </div>
